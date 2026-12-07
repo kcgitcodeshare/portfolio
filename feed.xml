@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Kenneth&#x27;s Portfolio</title>
-    <link href="https://github.com/kcgitcodeshare/portfolio/feed.xml" rel="self" />
-    <link href="https://github.com/kcgitcodeshare/portfolio" />
+    <link href="https://kcgitcodeshare.github.io/portfolio/feed.xml" rel="self" />
+    <link href="https://kcgitcodeshare.github.io/portfolio" />
     <updated>1970-01-01T07:30:00+07:30</updated>
     <author>
         <name>Kenneth</name>
     </author>
-    <id>https://github.com/kcgitcodeshare/portfolio</id>
+    <id>https://kcgitcodeshare.github.io/portfolio</id>
 
 </feed>

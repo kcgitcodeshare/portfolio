@@ -2,8 +2,8 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "Kenneth&#x27;s Portfolio",
     "description": "",
-    "home_page_url": "https://github.com/kcgitcodeshare/portfolio",
-    "feed_url": "https://github.com/kcgitcodeshare/portfolio/feed.json",
+    "home_page_url": "https://kcgitcodeshare.github.io/portfolio",
+    "feed_url": "https://kcgitcodeshare.github.io/portfolio/feed.json",
     "user_comment": "",
     "author": {
         "name": "Kenneth"
